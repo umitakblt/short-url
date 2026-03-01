@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="tr" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayfa Bulunamadı | GulVer Yazılım</title>
+    <link th:href="@{/styles/cssandjs/main.css}" rel="stylesheet" />
+</head>
+<body>
+
+<div class="content-wrapper">
+    <img th:src="@{/images/404.svg}" alt="404 GulVerYazilim" class="logo-404">
+
+    <h2>Aradığınız sayfa şu anda erişilebilir değil.</h2>
+
+    <p>
+        Aradığınız sayfa şu anda erişilebilir değil. Muhtemelen sayfa kaldırılmış, taşınmış veya geçici olarak devre dışı bırakılmış olabilir. Lütfen URL'yi kontrol edin veya ana sayfaya dönerek başka içeriklere göz atın.
+    </p>
+
+    <a th:href="@{https://güventeknik.com}" class="btn-primary">GulVerYazılım Anasayfa</a>
+</div>
+
+</body>
+</html>

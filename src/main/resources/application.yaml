@@ -1,0 +1,49 @@
+spring:
+  application:
+    name: short-url
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/shorturl
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+  mvc:
+    view:
+      prefix: /templates/
+      suffix: .html
+    throw-exception-if-no-handler-found: true
+
+  web:
+    resources:
+      add-mappings: true
+
+server:
+  error:
+    path: /error
+    whitelabel:
+      enabled: false
+  port: 8081
+
+digital-insurance:
+  hazelcast:
+    aws-config-enabled: false
+    hazelcast-instance-name: digitalInsuranceShortUrl
+    tcp-ip-members:
+    kubernetes-config-enabled: false
+    kubernetes-namespace:
+    kubernetes-service-dns-name:
+    kubernetes-service-name:
+    multicast-config-enabled: false
+    tcp-config-enabled: false
+    backup-count: 1
+    time-to-live-second: 300
+    port: 5701
